@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <!--Meta charset-->
+    <meta charset="UTF-8">
+
+    <!--Meta name-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HTML tags demonstration page">
+
+    <title>HTML Tags</title>
+
+    <!--Base tag-->
+    <base href="https://www.google.com/" target="_blank">
+
+    <!--LINK tag-->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <!--HEADER tag-->
+    <header>
+    <h1>HTML Tags</h1>
+    </header>
+
+    <!--Bold & Italic tag-->
+    <p>
+        HTML stands for <i><b>HyperText Markup Language</b></i>.
+    </p>
+
+    <!--Anchor using base URL-->
+    <h2>Anchor tag example</h2>
+    <p>
+      Visit <a href="about">About page</a> 
+    </p>
+
+    <!--Abbreviation tag-->
+    <h2>Abbreviation tag example</h2>
+    <p>
+        <abbr title="HyperText Markup Language">HTML</abbr>
+        is used to create web pages.
+    </p>
+
+    <!--Article tag-->
+    <h3>Article tag example</h3>
+    <article>
+        <h2>About HTML</h2>
+        HTML is easy to learn.<br>
+        It is used with CSS and JavaScript.
+    </article>
+
+    <!--Aside tag-->
+    <h2>Aside tag example</h2>
+    <aside>
+        <h3>Did You Know</h3>
+        HTML stands for HyperText Markup Language.<br>
+        It was created in 1991.
+    </aside>
+
+    <!--Div-->
+    <h3>Division tag example</h3>
+    <div>
+        <p>
+            This is a div  element.
+        </p>
+    </div>
+
+    <!--Figure and Figcaption-->
+    <figure>
+        <img src="https://media.geeksforgeeks.org/wp-content/cdn-uploads/20220630132824/HTML-Full-Form.jpg" alt="Sample Image"
+            width="200"
+            height="100" >
+        
+        <figcaption>Figure: Sample Image</figcaption>
+    </figure>
+
+    <!--Canvas-->
+    <h3>Canvas Example</h3>
+    <canvas width="200" height="100" style="border:1px solid black;">
+        Your browser does not support canvas.
+    </canvas>
+
+    <!--Details-->
+    <h3>Details Tag</h3>
+    <details>
+        <summary>Click to see more</summary>
+        HTML is easy to learn.
+    </details>
+
+    <!--Audio-->
+    <h3>Audio Example</h3>
+    <audio controls>
+        <source src="sample-audio.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+
+    <!--Form and Buttons-->
+    <h3>Form with fieldset</h3>
+
+    <form>
+        <fieldset>
+            <legend>User Information</legend>
+
+        <!--Text, Email & Password-->
+        Name:<br>
+        <input type="text" placeholder="Enter your name"><br><br>
+
+        Email:<br>
+        <input type="email" placeholder="example@gmail.com"><br><br>
+
+        Password:<br>
+        <input type="password"><br><br>
+
+        <!--Radio Buttons-->
+        Gender:<br>
+        <input type="radio" name="gender">Male
+        <input type="radio" name="gender">Female<br><br>
+
+        <!--Checkbox-->
+        Hobbies:<br>
+        <input type="checkbox">Reading
+        <input type="checkbox">Sports<br><br>
+
+        <!--Button Types-->
+        <input type="button" value="Normal Button"><br><br>
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset"><br><br>
+
+        <!--File-->
+        Upload File:<br>
+        <input type="file"><br><br>
+
+        <!--Hidden-->
+        <input type="hidden" value="hiddenData">
+
+        <!--Image Button-->
+        Image Button:<br>
+        <input type="image"
+               src="https://via.placeholder.com/100"
+               alt="Submit Image"><br><br>
+
+        <!--Date & Time-->
+        Date:<br>
+        <input type="date"><br><br>
+
+        Time:<br>
+        <input type="time"><br><br>
+
+        Month:<br>
+        <input type="month"><br><br>
+
+        Week:<br>
+        <input type="week"><br><br>
+
+        Datetime:<br>
+        <input type="datetime"><br><br>
+
+        Datetime Local:<br>
+        <input type="datetime-local"><br><br>
+
+        <!--Number & Range-->
+        Number:<br>
+        <input type="number"><br><br>
+
+        Range:<br>
+        <input type="range"><br><br>
+
+        <!--URL, Search, Tel-->
+        Website URL:<br>
+        <input type="url"><br><br>
+
+        Search:<br>
+        <input type="search"><br><br>
+
+        Telephone:<br>
+        <input type="tel"><br><br>
+
+        <!--Color-->
+        Pick a Color:<br>
+        <input type="color"><br><br>
+
+
+        </fieldset>
+    </form>
+
+
+    <!--BDO tag-->
+    <p>
+        Normal text direction:
+        <bdo dir="ltr">Hello World</bdo>
+    </p>
+
+    <p>
+        Reversed text direction:
+        <bdo dir="rtl">Hello World</bdo>
+    </p>
+
+    <!--BDI tag-->
+    <p>
+        Usernames list:
+        <ol>
+            <li>User <bdi>Riya</bdi> :90 points</li>
+            <li>User <bdi>Priya</bdi> :85 points</li>
+        </ol>
+    </p>
+
+    <!--Blockquote-->
+    <h3>Blockquote Example</h3>
+    <blockquote>
+        The best way to predict the future is to invent it.
+    </blockquote>
+
+    <!--Cite-->
+    <h3>Source Citation</h3>
+    <p>
+        <cite>-Niharika</cite>
+    </p>
+
+    <!--Code-->
+    <h3>Code tag example</h3>
+    <p>
+        HTML example:
+        <code>&lt;p&gt;Hello World&lt;/p&gt;</code>
+    </p>
+
+    <!--Table with Caption, Colgroup and Col-->
+    <h3>Table Example</h3>
+
+    <table border="1">
+        <caption>Student Marks Table</caption>
+
+        <colgroup>
+            <col style="background-color: lightgray;">
+            <col style="background-color: lightyellow;">
+            <col style="background-color: lightblue;">
+        </colgroup>
+
+        <tr>
+            <th>Name</th>
+            <th>Subject</th>
+            <th>Marks</th>
+        </tr>
+
+        <tr>
+            <td>Riya</td>
+            <td>HTML</td>
+            <td>95</td>
+        </tr>
+
+        <tr>
+            <td>Priya</td>
+            <td>CSS</td>
+            <td>90</td>
+        </tr>
+    </table>
+
+    <!--Data tag-->
+    <h3>Data Tag Example</h3>
+    <p>
+        Product Price:
+        <data value="499">$499</data>
+    </p>
+
+    <!--Datalist tag-->
+    <h3>Datalist Example</h3>
+    <form>
+        Choose a browser:<br>
+        <input list="browsers" name="browser">
+        <datalist id="browsers">
+            <option value="Chrome">
+            <option value="Firefox">
+            <option value="Safari">
+        </datalist>
+    </form>
+
+    <!--Definition List-->
+    <h3>Definition List (dl,dt,dd)</h3>
+    <dl>
+        <dt><i>HTML</i></dt>
+        <dd>HyperText Markup Language</dd>
+
+        <dt><i>CSS</i></dt>
+        <dd>Cascading Style Sheets</dd>
+
+        <dt><i>JS</i></dt>
+        <dd>JavaScript</dd>
+    </dl>
+
+    <!--DFN tag-->
+    <h3>DFN Tag Example</h3>
+    <p>
+        <dfn>HTML</dfn> is the standard language used to create web pages.
+    </p>
+
+    <!--Dialog tag-->
+    <h3>Dialog Tag Example</h3>
+    <dialog open>
+        This is a dialog box created using the dialog tag.
+    </dialog><br><br><br>
+
+    <!--EM tag-->
+    <h3>Emphasis Tag Example</h3>
+    <p>
+        Learning <em>HTML</em> is very important for web development.
+    </p>
+
+    <!--Embed Tag-->
+    <h3>Embed Tag Example</h3>
+    <embed src="https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf"
+           type="application/pdf"
+           width="300"
+           height="200">
+
+
+    <!--HGROUP-->
+    <h3>Hgroup Tag Example</h3>
+    <hgroup>
+        <h1>Web Development</h1>
+        <h2>HTML Basics</h2>
+    </hgroup>
+
+
+    <!--IMG-->
+    <h3>Image Tag Example</h3>
+    <img src="https://canto.com/cdn/2019/07/19194417/insert-image-html.jpg"
+         alt="Sample Image"
+         width="200"
+         height="150">
+
+    
+    <!--IFRAME-->
+    <h3>Iframe Tag Example</h3>
+    <iframe src="https://www.investopedia.com/thmb/33J47lYaGMBV4nx8vdJNtHBv3cY=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/html.asp-final-86da30eff12f46f3a1394efb0b137103.png"
+            width="100"
+            height="200"
+            title="Example Website">
+    </iframe>
+
+
+    <!--MAIN-->
+    <main>
+        <h1>HTML Tags Demo</h1>
+
+        <!--INS-->
+        <p>
+            This content was <ins>added later</ins> to the document.
+        </p>
+
+        <!--MARK-->
+        <p>
+            HTML is a <mark>markup language</mark> used for the web.
+        </p>
+
+        <!--KBD-->
+        <p>
+            Save the file by pressing <kbd>Ctrl</kbd> + <kbd>S</kbd>.
+        </p>
+
+        <!--LABEL-->
+        <h3>Label Example</h3>
+        <form>
+            <label for="username">Username:</label><br>
+            <input type="text" id="username"><br><br>
+        </form>
+
+        <!--MENU-->
+        <h3>Menu Example</h3>
+        <menu>
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+        </menu>
+
+        <!--IMAGE MAP-->
+        <h3>Map Tag Example</h3>
+        <img src="https://via.placeholder.com/300"
+             alt="Map Image"
+             usemap="#imagemap">
+
+        <map name="imagemap">
+            <area shape="rect"
+                  coords="0,0,150,150"
+                  href="https://www.google.com"
+                  alt="Google">
+        </map>
+
+
+        <!--MATH-->
+        <h3>MathML Example</h3>
+        <math>
+            <mrow>
+                <mi>a</mi>
+                <mo>=</mo>
+                <msqrt>
+                    <mi>b</mi>
+                </msqrt>
+            </mrow>
+        </math>
+    </main>
+
+
+
+
+    
+
+    <!--Address tag-->
+    <h3>Address tag example</h3>
+    <address>
+        Written by: Niharika Bharti <br>
+        Email: <a href="mailto:niharikabharti@gmail.com">niharikabharti@gmail.com</a><br>
+        Location: India
+    </address>
+    
+
+    <!--Footer tag-->
+    <footer>
+        2026 HTML Learning Page<br>
+        All rights reserved.
+    </footer>
+
+
+    <!--NAV-->
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <!--NOSCRIPT-->
+    <noscript>
+        JavaScript is disabled in your browser.
+    </noscript>
+
+    <!--OBJECT with PARAM-->
+    <h3>Object & Param Example</h3>
+    <object data="sample.pdf" type="application/pdf" width="300" height="200">
+        <param name="view" value="Fit">
+        PDF cannot be displayed.
+    </object>
+
+    <!--SELECT with OPTGROUP & OPTION-->
+    <h3>Select, Optgroup & Option</h3>
+    <form>
+        <label for="course">Choose a course:</label><br>
+        <select id="course">
+            <optgroup label="Web Development">
+                <option>HTML</option>
+                <option>CSS</option>
+                <option>JavaScript</option>
+            </optgroup>
+
+            <optgroup label="Programming">
+                <option>Python</option>
+                <option>Java</option>
+            </optgroup>
+        </select>
+    </form>
+
+
+    <!--OUTPUT-->
+    <h3>Output Tag Example</h3>
+    <form oninput="result.value = Number(a.value) + Number(b.value)">
+        <input type="number" id="a" value="5">
+        +
+        <input type="number" id="b" value="3">
+        =
+        <output name="result"></output>
+    </form>
+
+
+    <!--PICTURE-->
+    <h3>Picture Tag Example</h3>
+    <picture>
+        <source srcset="https://via.placeholder.com/300" media="(min-width: 600px)">
+        <img src="https://via.placeholder.com/150" alt="Responsive Image">
+    </picture>
+
+
+     <!--PRE-->
+    <h3>Preformatted text</h3>
+    <pre>
+        HTML preserves
+               spaces
+                      and line breaks.
+    </pre>
+
+
+</body>
+</html>
